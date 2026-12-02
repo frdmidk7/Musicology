@@ -29,3 +29,9 @@ header {
   height: 90px,;
   width: 75px;
  }
+ .hero {
+  background-image: url(../assets/images/background.png);
+  background-size: cover;
+  background-position: center;
+  height: 600px;
+ }
